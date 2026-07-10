@@ -6,7 +6,7 @@ const socialIcons = {
 };
 
 const socialHrefs = {
-  instagram: '#', // TODO: preencher link real do Instagram
+  instagram: 'https://www.instagram.com/jogatinasolidariaapae/',
   whatsapp: `https://wa.me/${WHATSAPP_NUMBER}`,
 };
 
