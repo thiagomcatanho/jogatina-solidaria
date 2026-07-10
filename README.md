@@ -55,20 +55,18 @@ jogatina-solidaria/
 
 Todos os itens abaixo estão marcados no código com `<!-- TODO: preencher -->` e `[PREENCHER]`:
 
-- [ ] **Texto institucional sobre a APAE Recife** — `src/components/About.js`
 - [ ] **Percentual exato destinado à APAE** — `src/components/Donate.js`
-- [ ] **Chave PIX e QR Code de doação** — `src/components/Donate.js`
+- [ ] **QR Code de doação** (a chave PIX via CNPJ já está preenchida) — `src/components/Donate.js`
 - [ ] **Explicação sobre repasse do dinheiro à APAE** — `src/components/Faq.js`
-- [ ] **Informações sobre alimentação no evento** — `src/components/Faq.js`
-- [ ] **Link oficial de venda de ingressos** (botão "Comprar Ingresso") — `src/components/Contact.js`
-- [ ] **Links reais das redes sociais** (Instagram e Facebook — o WhatsApp já está configurado) — `src/components/Contact.js` e `src/components/Footer.js`
+- [ ] **Link oficial de venda de ingressos** (botão "Comprar Ingresso") — `src/components/Tickets.js`
+- [ ] **Link real do Instagram** (o WhatsApp já está configurado; Facebook foi removido do site) — `src/components/Contact.js` e `src/components/Footer.js`
 - [ ] **Fotos reais das edições anteriores** (hoje usando `placehold.co`) — `src/components/Gallery.js`
 - [ ] **Link do álbum externo "Ver mais fotos"** — `src/components/Gallery.js`
 - [ ] **Logos de patrocinadores** — `src/components/Sponsors.js`
 - [ ] **`favicon.ico` definitivo** (atual é um placeholder gerado) — `public/`
 - [ ] **URL final do site** nas meta tags Open Graph — `index.html`
 
-Já preenchidos: data do evento (28/08/2026), endereço da APAE Recife, número de WhatsApp, contagem de participantes, logo oficial (`src/assets/images/logo.png`, usado no header e footer) e `og-image.jpg` (gerado a partir do banner promocional já usado no site de ingressos). O formulário de contato por e-mail foi removido — a seção `#contato` agora foca em direcionar para o site oficial de ingressos, WhatsApp e redes sociais.
+Já preenchidos: data do evento (28/08/2026), endereço da APAE Recife, número de WhatsApp, contagem de participantes, texto institucional completo da APAE Recife (missão, visão e valores), logo oficial (`src/assets/images/logo.png`, usado no header e footer) e `og-image.jpg` (gerado a partir do banner promocional já usado no site de ingressos). O formulário de contato por e-mail foi removido. A antiga seção única "Inscrições e contato" foi separada em duas: `#inscricoes` (`src/components/Tickets.js`, com o CTA de compra de ingresso e o endereço) e `#contato` (`src/components/Contact.js`, unificada em WhatsApp + Instagram, já que são os únicos canais reais). O FAQ também já traz os avisos do dia do evento (jogos, canecos, alimentação, estacionamento e chave PIX).
 
 ## Acessibilidade e performance
 

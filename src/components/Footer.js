@@ -28,6 +28,7 @@ export function Footer() {
             <li><a href="#doe">Doe</a></li>
             <li><a href="#patrocinadores">Patrocinadores</a></li>
             <li><a href="#faq">FAQ</a></li>
+            <li><a href="#inscricoes">Inscrições</a></li>
             <li><a href="#contato">Contato</a></li>
           </ul>
         </div>
@@ -36,7 +37,6 @@ export function Footer() {
           <h4>Redes sociais</h4>
           <div class="footer-social">
             <a href="${socialHrefs.instagram}" class="social-link" aria-label="Instagram da Jogatina Solidária" target="_blank" rel="noopener noreferrer">${socialIcons.instagram}</a>
-            <a href="${socialHrefs.facebook}" class="social-link" aria-label="Facebook da Jogatina Solidária" target="_blank" rel="noopener noreferrer">${socialIcons.facebook}</a>
             <a href="${socialHrefs.whatsapp}" class="social-link" aria-label="WhatsApp da Jogatina Solidária" target="_blank" rel="noopener noreferrer">${socialIcons.whatsapp}</a>
           </div>
         </div>

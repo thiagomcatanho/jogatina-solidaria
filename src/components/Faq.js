@@ -4,20 +4,24 @@ const faqs = [
     a: 'Não! Haverá monitores especializados no local para ensinar as regras de todos os jogos disponíveis, então iniciantes são muito bem-vindos.',
   },
   {
-    q: 'Posso ir com crianças?',
-    a: 'Sim! O evento é para toda a família, com jogos para diferentes idades e um ambiente seguro e acolhedor.',
-  },
-  {
-    q: 'Como o dinheiro é repassado à APAE?',
-    a: '<!-- TODO: preencher --> [PREENCHER: explicação sobre como a arrecadação é repassada e utilizada pela APAE Recife.]',
-  },
-  {
     q: 'Posso levar meus próprios jogos?',
-    a: 'Sim! Trazer seus próprios jogos de tabuleiro para compartilhar com outros participantes é muito bem-vindo.',
+    a: 'Sim! Trazer jogos da sua coleção para compartilhar é muito bem-vindo — combine com os colegas antes. E lembre-se: cuide dos jogos dos outros como se fossem seus, sem rasgar ou perder peças.',
   },
   {
-    q: 'Haverá alimentação no local?',
-    a: '<!-- TODO: preencher --> [PREENCHER: informações sobre praça de alimentação, food trucks ou lanches disponíveis.]',
+    q: 'Posso levar minha caneca ou copo?',
+    a: 'Pode e é super bem-vindo! Vamos disponibilizar copos descartáveis, mas trazer o seu caneco ajuda a reduzir o desperdício. Só pedimos para não deixar copos em cima das mesas de jogo, para evitar acidentes.',
+  },
+  {
+    q: 'Haverá alimentação e bebidas no local?',
+    a: 'Teremos café e água à vontade durante todo o evento, além de um refeitório no andar inferior. Não é permitido consumo de bebidas alcoólicas no local.',
+  },
+  {
+    q: 'Terá estacionamento no local?',
+    a: 'Sim, temos 3 estacionamentos com vagas limitadas. Pedimos atenção ao estacionar para não atrapalhar o veículo dos colegas.',
+  },
+  {
+    q: 'Qual a chave PIX para doação?',
+    a: 'Você pode doar diretamente usando o CNPJ 11.024.940/0001-37 como chave PIX.',
   },
   {
     q: 'Como me inscrevo?',

@@ -22,7 +22,7 @@ export function Hero() {
         </div>
 
         <div class="hero-actions">
-          <a href="#contato" class="btn btn-primary">Quero Participar</a>
+          <a href="#inscricoes" class="btn btn-primary">Quero Participar</a>
           <a href="#sobre" class="btn btn-outline-light">Saiba Mais</a>
         </div>
       </div>

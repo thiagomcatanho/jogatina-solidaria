@@ -9,6 +9,7 @@ import { Gallery } from './components/Gallery.js';
 import { Donate } from './components/Donate.js';
 import { Sponsors } from './components/Sponsors.js';
 import { Faq } from './components/Faq.js';
+import { Tickets } from './components/Tickets.js';
 import { Contact } from './components/Contact.js';
 import { Footer } from './components/Footer.js';
 
@@ -31,6 +32,7 @@ app.innerHTML = `
     ${Donate()}
     ${Sponsors()}
     ${Faq()}
+    ${Tickets()}
     ${Contact()}
   </main>
   ${Footer()}

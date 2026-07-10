@@ -17,9 +17,10 @@ export function Header() {
             <li><a href="#doe">Doe</a></li>
             <li><a href="#patrocinadores">Patrocinadores</a></li>
             <li><a href="#faq">FAQ</a></li>
+            <li><a href="#inscricoes">Inscrições</a></li>
             <li><a href="#contato">Contato</a></li>
           </ul>
-          <a href="#contato" class="btn btn-primary nav-cta">Quero Participar</a>
+          <a href="#inscricoes" class="btn btn-primary nav-cta">Quero Participar</a>
         </nav>
 
         <button class="hamburger" id="hamburger-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
@@ -38,8 +39,9 @@ export function Header() {
       <a href="#doe">Doe</a>
       <a href="#patrocinadores">Patrocinadores</a>
       <a href="#faq">FAQ</a>
+      <a href="#inscricoes">Inscrições</a>
       <a href="#contato">Contato</a>
-      <a href="#contato" class="btn btn-primary">Quero Participar</a>
+      <a href="#inscricoes" class="btn btn-primary">Quero Participar</a>
     </nav>
   `;
 }

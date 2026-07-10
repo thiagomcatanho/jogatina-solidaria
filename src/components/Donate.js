@@ -12,7 +12,7 @@ export function Donate() {
             <div class="support-icon" aria-hidden="true">🎟️</div>
             <h3>Compre um ingresso</h3>
             <p>Participe do evento e, ao garantir sua entrada, já estará contribuindo diretamente com a causa.</p>
-            <a href="#contato" class="btn btn-primary btn-block">Quero Participar</a>
+            <a href="#inscricoes" class="btn btn-primary btn-block">Quero Participar</a>
           </div>
           <div class="card support-card reveal">
             <div class="support-icon" aria-hidden="true">💝</div>
@@ -28,16 +28,11 @@ export function Donate() {
           </div>
         </div>
 
-        <div class="donation-percentage reveal">
-          <span class="percentage"><!-- TODO: preencher -->[30%]</span>
-          <span>da arrecadação do evento vai direto para a APAE Recife</span>
-        </div>
-
         <div class="pix-block reveal" id="pix">
           <h3 class="section-title" style="font-size: 1.5rem;">Doe via PIX</h3>
           <p>Escaneie o QR Code ou copie a chave abaixo para doar diretamente à APAE Recife.</p>
           <div class="pix-qr" aria-hidden="true">[QR Code PIX — PREENCHER]</div>
-          <span class="pix-key"><!-- TODO: preencher chave PIX -->[chave-pix@apaerecife.org.br]</span>
+          <span class="pix-key">CNPJ 11.024.940/0001-37</span>
         </div>
       </div>
     </section>
